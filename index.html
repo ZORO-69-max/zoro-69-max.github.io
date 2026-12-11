@@ -2,10 +2,26 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <title>welcome page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的论坛欢迎页</title>
+  <style>
+    /* 去掉浏览器默认的四周白边 */
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center; /* 让标题等文字也一起居中 */
+    }
+    /* 让图片铺满屏幕 100% 宽度并保持比例 */
+    .full-img {
+      width: 100%;
+      height: auto;
+      display: block; /* 消除图片底部自带的几像素微小空隙 */
+      margin: 0 auto;
+    }
+  </style>
 </head>
 <body>
-  <h1>welcome</h1>
-  <img src="wallpaper_2.png" alt="论坛配图" style="max-width: 100%; height: auto;">
+  <img src="wallpaper.png" alt="论坛配图" class="full-img">
+  <h1>欢迎来到我的论坛</h1>
 </body>
 </html>
