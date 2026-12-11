@@ -13,99 +13,95 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background-color: #f4f5f7;
-      color: #1f2329;
+      background-color: #eef3ef; /* 林间晨雾浅绿背景 */
+      color: #1b2e23;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      padding: 24px;
     }
 
-    .container {
-      width: 100%;
-      max-width: 640px;
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 48px 32px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-      text-align: center;
-    }
-
-    /* 第一部分：标题 */
+    /* 第一大部分：宽度 100% 的标题 */
     .header-section {
-      margin-bottom: 48px;
+      width: 100%;
+      background-color: #1b4332; /* 深森林绿 */
+      color: #d8f3dc; /* 嫩叶浅绿文字 */
+      text-align: center;
+      padding: 28px 16px;
+      border-bottom: 4px solid #583101; /* 树皮深棕分隔线 */
+      box-shadow: 0 4px 12px rgba(27, 67, 50, 0.15);
     }
 
     .header-section h1 {
-      font-size: 36px;
+      font-size: clamp(28px, 4vw, 44px);
       font-weight: 700;
-      letter-spacing: 2px;
-      color: #111827;
+      letter-spacing: 4px;
     }
 
-    /* 第二部分：左右双按钮 */
+    /* 第二大部分：居中容纳两个按钮 */
     .action-section {
-      display: flex;
-      gap: 20px;
-      justify-content: center;
-    }
-
-    .btn {
       flex: 1;
+      width: 100%;
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 72px;
-      font-size: 22px;
-      font-weight: 600;
+      gap: 8vw; /* 两个按钮之间的间距 */
+      padding: 20px;
+    }
+
+    /* 两个按钮占屏幕长宽各 30% */
+    .btn {
+      width: 30vw;
+      height: 30vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-size: clamp(20px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: 2px;
       text-decoration: none;
-      border-radius: 12px;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+      border-radius: 18px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
     }
 
     .btn:active {
-      transform: scale(0.98);
+      transform: scale(0.97);
     }
 
-    /* 左边：我要买币 */
+    .btn:hover {
+      filter: brightness(1.06);
+    }
+
+    /* 左边：我要买币（茂密树冠绿） */
     .btn-buy {
-      background-color: #f59e0b;
-      color: #ffffff;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+      background-color: #2d6a4f;
+      color: #f4f9f5;
+      border: 3px solid #40916c;
+      box-shadow: 0 10px 24px rgba(45, 106, 79, 0.28);
     }
 
-    .btn-buy:hover {
-      opacity: 0.92;
-    }
-
-    /* 右边：我要卖币 */
+    /* 右边：我要卖币（原木树干棕） */
     .btn-sell {
-      background-color: #2563eb;
-      color: #ffffff;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
-    }
-
-    .btn-sell:hover {
-      opacity: 0.92;
+      background-color: #6b4423;
+      color: #fdf8f2;
+      border: 3px solid #8c5a32;
+      box-shadow: 0 10px 24px rgba(107, 68, 35, 0.28);
     }
   </style>
 </head>
 <body>
 
-  <main class="container">
-    <!-- 第一大部分：标题 -->
-    <header class="header-section">
-      <h1>金币买卖所</h1>
-    </header>
+  <!-- 第一大部分：标题（100% 宽度） -->
+  <header class="header-section">
+    <h1>金币买卖所</h1>
+  </header>
 
-    <!-- 第二大部分：左右两个按钮 -->
-    <section class="action-section">
-      <a href="buy.html" class="btn btn-buy">我要买币</a>
-      <a href="sell.html" class="btn btn-sell">我要卖币</a>
-    </section>
+  <!-- 第二大部分：左右两个按钮（各占屏幕 30% 宽高） -->
+  <main class="action-section">
+    <a href="buy.html" class="btn btn-buy">我要买币</a>
+    <a href="sell.html" class="btn btn-sell">我要卖币</a>
   </main>
 
 </body>
 </html>
+
