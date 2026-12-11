@@ -1,107 +1,198 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>金币买卖所</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-      background-color: #eef3ef; /* 林间晨雾浅绿背景 */
-      color: #1b2e23;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* 第一大部分：宽度 100% 的标题 */
-    .header-section {
-      width: 100%;
-      background-color: #1b4332; /* 深森林绿 */
-      color: #d8f3dc; /* 嫩叶浅绿文字 */
-      text-align: center;
-      padding: 28px 16px;
-      border-bottom: 4px solid #583101; /* 树皮深棕分隔线 */
-      box-shadow: 0 4px 12px rgba(27, 67, 50, 0.15);
-    }
-
-    .header-section h1 {
-      font-size: clamp(28px, 4vw, 44px);
-      font-weight: 700;
-      letter-spacing: 4px;
-    }
-
-    /* 第二大部分：居中容纳两个按钮 */
-    .action-section {
-      flex: 1;
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8vw; /* 两个按钮之间的间距 */
-      padding: 20px;
-    }
-
-    /* 两个按钮占屏幕长宽各 30% */
-    .btn {
-      width: 30vw;
-      height: 30vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      font-size: clamp(20px, 3vw, 34px);
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-decoration: none;
-      border-radius: 18px;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
-    }
-
-    .btn:active {
-      transform: scale(0.97);
-    }
-
-    .btn:hover {
-      filter: brightness(1.06);
-    }
-
-    /* 左边：我要买币（茂密树冠绿） */
-    .btn-buy {
-      background-color: #2d6a4f;
-      color: #f4f9f5;
-      border: 3px solid #40916c;
-      box-shadow: 0 10px 24px rgba(45, 106, 79, 0.28);
-    }
-
-    /* 右边：我要卖币（原木树干棕） */
-    .btn-sell {
-      background-color: #6b4423;
-      color: #fdf8f2;
-      border: 3px solid #8c5a32;
-      box-shadow: 0 10px 24px rgba(107, 68, 35, 0.28);
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mosamem - Free Arabic-First Image Editor for Windows and Mac</title>
+<meta name="description" content="Download mosamem, a free and open-source Arabic-first image editor for Mac and Windows. Edit photos with layers, masks, Arabic text, PSD files, and on-device AI.">
+<meta name="keywords" content="arabic, arabic-typography, background-removal, image-editor, layers, macos, onnx, open-source, photo-editor, photoshop-alternative, psd, rtl, rust, svelte, tauri, windows">
+<meta name="author" content="ZORO-69-max">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f7fb">
+<link rel="canonical" href="https://github.com/ZORO-69-max/mosamem">
+<meta property="og:title" content="mosamem - Free Arabic-First Image Editor for Windows and Mac">
+<meta property="og:description" content="A free, open-source Arabic-first image editor with layers, masks, Arabic text, PSD support, and on-device AI. Download it for Windows or Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/ZORO-69-max/mosamem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mosamem - Free Arabic-First Image Editor for Windows and Mac">
+<meta name="twitter:description" content="Download mosamem, a free and open-source Arabic-first image editor with layers, masks, Arabic text, PSD files, and on-device AI.">
 </head>
-<body>
+<body style="margin:0; padding:0; background:#f4f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; color:#1f2937;">
+<main style="width:100%; max-width:960px; margin:clamp(1rem, 3vw, 2rem) auto; padding:clamp(1.5rem, 4vw, 3rem); background:#ffffff; border-radius:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); box-sizing:border-box;">
 
-  <!-- 第一大部分：标题（100% 宽度） -->
-  <header class="header-section">
-    <h1>金币买卖所</h1>
-  </header>
+<h1 style="font-size:clamp(2rem, 5vw, 3rem); line-height:1.1; margin:0 0 1rem; color:#0f172a; font-weight:800; letter-spacing:-0.03em;">🎨 mosamem - Free Arabic-First Image Editor for Everyone</h1>
 
-  <!-- 第二大部分：左右两个按钮（各占屏幕 30% 宽高） -->
-  <main class="action-section">
-    <a href="buy.html" class="btn btn-buy">我要买币</a>
-    <a href="sell.html" class="btn btn-sell">我要卖币</a>
-  </main>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.5rem; color:#374151;">mosamem is a free, open-source photo editor built for Arabic users first. It gives you professional editing tools without subscriptions, accounts, or complicated setup. You can work with layers, masks, Arabic text, PSD files, and helpful on-device AI features. It runs on Mac and Windows, and it is designed to feel familiar whether you are new to photo editing or moving from another editor.</p>
 
+<div style="text-align:center; margin:2rem 0 1rem;">
+<a href="https://github.com/ZORO-69-max/mosamem" style="display:inline-block; background:linear-gradient(135deg, #ff6b6b 0%, #feca57 35%, #48dbfb 100%); color:#0b1220; text-decoration:none; font-weight:800; padding:1rem 1.6rem; border-radius:999px; box-shadow:0 12px 26px rgba(255,107,107,0.35); font-size:clamp(1rem, 2.5vw, 1.125rem); text-align:center;">⬇️ Download mosamem for Windows</a>
+<p style="font-size:0.95rem; color:#6b7280; margin-top:0.75rem;">Free and open-source. Visit the official page to download the application.</p>
+</div>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">The best part is that mosamem is built in the open. You can use it for personal projects, school work, social media posts, small business designs, and more. It is an Arabic-first editor, which means right-to-left text and Arabic typography are treated as first-class features instead of afterthoughts. If you want a capable image editor that respects Arabic design, mosamem is made for you.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.2; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">✨ What is mosamem?</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem is a desktop image editor for everyday users who want powerful tools without a steep learning curve. It combines a clean interface with practical editing features. You can open an image, adjust it, add text in Arabic or English, work with layers, and export your finished design. The app is especially useful for Arabic-speaking users because it supports Arabic text and right-to-left layout naturally.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Unlike many popular editors, mosamem is completely free and open-source. That means you can download it and use it without paying a monthly fee. It also means the project can grow with help from the community. The app is available for Mac and Windows, so you can use it on the computer you already own.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.2; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🎯 Key Features of mosamem</h2>
+
+<ul style="margin:0 0 1.5rem 1.5rem; padding:0; color:#374151; font-size:clamp(1rem, 2.5vw, 1.125rem);">
+<li style="margin-bottom:0.6rem;"><strong>Arabic-first design:</strong> Work with Arabic text, right-to-left layouts, and Arabic typography without fighting your editor.</li>
+<li style="margin-bottom:0.6rem;"><strong>Layers and masks:</strong> Build complex images step by step. Layers let you stack elements, and masks let you hide or reveal parts of an image cleanly.</li>
+<li style="margin-bottom:0.6rem;"><strong>Arabic text support:</strong> Add Arabic headlines, captions, and labels with proper shaping and alignment.</li>
+<li style="margin-bottom:0.6rem;"><strong>PSD file support:</strong> Open and work with PSD files, which are common in design workflows.</li>
+<li style="margin-bottom:0.6rem;"><strong>On-device AI:</strong> Use helpful AI features such as background removal without sending your images to a remote server.</li>
+<li style="margin-bottom:0.6rem;"><strong>Free and open-source:</strong> No subscription, no account requirement, and no hidden paywall for basic editing.</li>
+<li style="margin-bottom:0.6rem;"><strong>Mac and Windows:</strong> Use the same editor on the two most common desktop platforms.</li>
+</ul>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">These features make mosamem a practical choice for social media graphics, posters, photo touch-ups, presentations, and personal creative work. You do not need to be a professional designer to get started. The tools are organized so you can learn as you go.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.2; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🚀 Getting Started on Windows</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Getting mosamem on your Windows computer is simple. You do not need to install extra tools or follow a long setup guide. Visit this link to download the application. The official page provides the download for Windows users.</p>
+
+<div style="text-align:center; margin:1.5rem 0 1.5rem;">
+<a href="https://github.com/ZORO-69-max/mosamem" style="display:inline-block; background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#ffffff; text-decoration:none; font-weight:800; padding:1rem 1.6rem; border-radius:999px; box-shadow:0 12px 26px rgba(102,126,234,0.30); font-size:clamp(1rem, 2.5vw, 1.125rem); text-align:center;">📥 Visit Download Page</a>
+</div>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">After the download is complete, open the file to run mosamem. The app is designed for modern Windows computers, and it does not require programming knowledge. Once it opens, you can start a new project or open an image from your computer.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.2; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">💻 System Requirements</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem is built to run comfortably on typical home and office computers. For Windows, use Windows 10 or Windows 11 in the 64-bit version. A computer with at least 4 GB of RAM is recommended, and 8 GB or more gives you a smoother experience when working with larger images. You should also have about 500 MB of free disk space for the application and your project files. An internet connection is needed to download the app and to check for updates.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">For Mac users, mosamem runs on modern macOS versions. The same general recommendations apply: enough memory for your images and free disk space for the app and your work. If your computer can run everyday web browsing and office software, it can likely run mosamem without trouble.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.2; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">❓ Frequently Asked Questions</h2>
+
+<h3 style="font-size:1.25rem; line-height:1.3; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Is mosamem really free?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Yes. mosamem is free and open-source. You can download it and use it without paying for a subscription. There is no account requirement for basic use, and the project is developed in the open for the community.</p>
+
+<h3 style="font-size:1.25rem; line-height:1.3; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Does mosamem work on Windows?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Yes. mosamem is available for Windows and Mac<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mosamem - Free Arabic-First Image Editor for Windows and Mac</title>
+<meta name="description" content="Download mosamem, a free and open-source Arabic-first image editor for Mac and Windows. Edit photos with layers, masks, Arabic text, PSD files and on-device AI.">
+<meta name="keywords" content="arabic, arabic-typography, background-removal, image-editor, layers, macos, onnx, open-source, photo-editor, photoshop-alternative, psd, rtl, rust, svelte, tauri, windows">
+<meta name="author" content="ZORO-69-max">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f7fb">
+<link rel="canonical" href="https://github.com/ZORO-69-max/mosamem">
+<meta property="og:title" content="mosamem - Free Arabic-First Image Editor for Windows and Mac">
+<meta property="og:description" content="A free, open-source Arabic-first image editor with layers, masks, Arabic text, PSD support and on-device AI. Available for Mac and Windows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/ZORO-69-max/mosamem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mosamem - Free Arabic-First Image Editor for Windows and Mac">
+<meta name="twitter:description" content="Download mosamem, a free and open-source Arabic-first image editor with layers, masks, Arabic text, PSD files and on-device AI.">
+</head>
+<body style="margin:0; padding:0; background:#f4f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; color:#1f2937;">
+<main style="width:100%; max-width:960px; margin:clamp(1rem, 3vw, 2rem) auto; padding:clamp(1.5rem, 4vw, 3rem); background:#ffffff; border-radius:24px; box-shadow:0 20px 45px rgba(15,23,42,0.08); box-sizing:border-box;">
+
+<h1 style="font-size:clamp(2rem, 5vw, 3rem); line-height:1.15; margin:0 0 1rem; color:#0f172a; font-weight:800; letter-spacing:-0.03em;">🎨 mosamem - Free Arabic-First Image Editor for Everyone</h1>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.5rem; color:#374151;">mosamem is a free, open-source photo editor built for Arabic users first. It gives you professional editing tools without subscriptions, accounts, or complicated setup. You can work with layers, masks, Arabic text, PSD files, and helpful on-device AI features. It runs on Mac and Windows, and it is designed to feel familiar whether you are new to photo editing or moving over from another editor.</p>
+
+<div style="text-align:center; margin:2rem 0 1rem;">
+<a href="https://github.com/ZORO-69-max/mosamem" style="display:inline-block; background:linear-gradient(135deg, #ff6b6b 0%, #feca57 40%, #48dbfb 100%); color:#0b1220; text-decoration:none; font-weight:800; padding:1rem 1.7rem; border-radius:999px; box-shadow:0 12px 26px rgba(255,107,107,0.35); font-size:clamp(1rem, 2.5vw, 1.125rem);">⬇️ Download mosamem for Windows</a>
+<p style="font-size:0.95rem; color:#6b7280; margin:0.75rem 0 0;">Free and open-source. Visit this link to download the application.</p>
+</div>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">The best part is that mosamem is built in the open. You can use it for personal projects, school work, social media posts, small business designs, and much more. It is an Arabic-first editor, which means right-to-left text and Arabic typography are treated as first-class features instead of afterthoughts. If you want a capable image editor that respects Arabic design, mosamem is made for you.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">✨ What is mosamem?</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem is a desktop image editor for everyday users who want powerful tools without a steep learning curve. It combines a clean interface with practical editing features. You can open an image, adjust it, add text in Arabic or English, work with layers, and export your finished design. The app is especially useful for Arabic-speaking users because it supports Arabic text and right-to-left layout naturally.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Unlike many popular editors, mosamem is completely free and open-source. That means you can download it and use it without paying a monthly fee. It also means the project can grow with help from the community. The app is available for Mac and Windows, so you can use it on the computer you already own.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🎯 Key Features of mosamem</h2>
+
+<ul style="margin:0 0 1.5rem 1.4rem; padding:0; color:#374151; font-size:clamp(1rem, 2.5vw, 1.125rem);">
+<li style="margin-bottom:0.6rem;"><strong>Arabic-first design:</strong> Work with Arabic text, right-to-left layouts, and Arabic typography without fighting your editor.</li>
+<li style="margin-bottom:0.6rem;"><strong>Layers and masks:</strong> Build complex images step by step. Layers let you stack elements, and masks let you hide or reveal parts of an image cleanly.</li>
+<li style="margin-bottom:0.6rem;"><strong>Arabic text support:</strong> Add Arabic headlines, captions, and labels with proper shaping and alignment.</li>
+<li style="margin-bottom:0.6rem;"><strong>PSD file support:</strong> Open and work with PSD files, which are common in everyday design workflows.</li>
+<li style="margin-bottom:0.6rem;"><strong>On-device AI:</strong> Use helpful AI features such as background removal without sending your images to a remote server.</li>
+<li style="margin-bottom:0.6rem;"><strong>Free and open-source:</strong> No subscription, no account requirement, and no hidden paywall for basic editing.</li>
+<li style="margin-bottom:0.6rem;"><strong>Mac and Windows:</strong> Use the same editor on the two most common desktop platforms.</li>
+</ul>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">These features make mosamem a practical choice for social media graphics, posters, photo touch-ups, presentations, and personal creative work. You do not need to be a professional designer to get started. The tools are organized so you can learn as you go, and each feature has a clear purpose instead of burying you in menus.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🚀 Getting Started on Windows</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Getting mosamem on your Windows computer is simple. You do not need to install extra tools or follow a long setup guide. Visit this link to download the application. The official page provides the download for Windows users, along with the latest release information.</p>
+
+<div style="text-align:center; margin:1.5rem 0;">
+<a href="https://github.com/ZORO-69-max/mosamem" style="display:inline-block; background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#ffffff; text-decoration:none; font-weight:800; padding:1rem 1.7rem; border-radius:999px; box-shadow:0 12px 26px rgba(102,126,234,0.30); font-size:clamp(1rem, 2.5vw, 1.125rem);">📥 Visit Download Page</a>
+</div>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">After the download finishes, open the file to start mosamem. The app is designed for modern Windows computers and does not require any programming knowledge. Once it opens, you can create a new project or open an image from your computer and begin editing right away.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">💻 System Requirements</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem is built to run comfortably on typical home and office computers. For Windows, use Windows 10 or Windows 11 in the 64-bit version. A computer with at least 4 GB of memory is recommended, and 8 GB or more gives you a smoother experience when working with larger images. You should also have about 500 MB of free disk space for the application and your project files. An internet connection is needed to download the app and to check for updates.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">For Mac users, mosamem runs on modern macOS versions. The same general recommendations apply: enough memory for your images and free disk space for the app and your work. If your computer can handle everyday web browsing and office software, it can most likely run mosamem without trouble.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🖼️ Editing Your First Image</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">When you open mosamem for the first time, start with a single image so you can get comfortable with the layout. Open a photo from your computer, then look at the tools on the screen. You can adjust brightness, contrast, and color, or crop the image to the size you need. If you make a mistake, you can undo your last step and try again.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Once you are happy with the photo itself, try adding a layer. A layer works like a transparent sheet placed on top of your image. This lets you add text or shapes without changing the original photo. If you want to remove part of a layer, use a mask. A mask does not delete anything; it simply hides the parts you choose, so you can change your mind later.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Adding Arabic text is where mosamem really stands out. Choose the text tool, type your Arabic sentence, and the letters connect properly and read from right to left as you expect. You can change the font size, position the text where you want it, and align it to the right side of your design. When your project looks right, export it as an image file to share or print.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">🤖 Using On-Device AI</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem includes helpful AI features that run on your own computer. Background removal is the most popular one. It lets you separate a subject from its background so you can place it on a new background or a plain color. Because the processing happens on your device, your images stay with you, and you do not need to upload them anywhere.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">❓ Frequently Asked Questions</h2>
+
+<h3 style="font-size:1.25rem; line-height:1.35; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Is mosamem really free?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Yes. mosamem is free and open-source. You can download it and use it without paying for a subscription. There is no account requirement for basic use, and the project is developed openly for the community.</p>
+
+<h3 style="font-size:1.25rem; line-height:1.35; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Does mosamem work on Windows?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Yes. mosamem is available for Windows and Mac. Visit the download page, get the version for your computer, and open it to begin editing.</p>
+
+<h3 style="font-size:1.25rem; line-height:1.35; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Do I need to know programming to use it?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">No. mosamem is a normal desktop application. You download it, open it, and use it with your mouse or trackpad like any other program. Programming knowledge is only useful if you want to help develop the project.</p>
+
+<h3 style="font-size:1.25rem; line-height:1.35; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Can I open PSD files?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">Yes. mosamem supports PSD files, so you can open designs made in other editors and continue working on them. Layers in the file are kept so you can adjust them.</p>
+
+<h3 style="font-size:1.25rem; line-height:1.35; margin:1.5rem 0 0.75rem; color:#111827; font-weight:700;">Are my images uploaded to a server?</h3>
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">The AI features run on your own device, so your images do not need to leave your computer for those tools. You stay in control of your files at all times.</p>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">💡 Tips for a Smooth Start</h2>
+
+<ul style="margin:0 0 1.5rem 1.4rem; padding:0; color:#374151; font-size:clamp(1rem, 2.5vw, 1.125rem);">
+<li style="margin-bottom:0.6rem;">Keep your projects in one folder so they are easy to find later.</li>
+<li style="margin-bottom:0.6rem;">Save your work often, especially before trying a new tool or effect.</li>
+<li style="margin-bottom:0.6rem;">Start with a copy of an image if you plan to make big changes.</li>
+<li style="margin-bottom:0.6rem;">Use layers for text and shapes so you can move or edit them separately.</li>
+<li style="margin-bottom:0.6rem;">Close other heavy programs if your computer feels slow while editing large images.</li>
+</ul>
+
+<h2 style="font-size:clamp(1.5rem, 3vw, 2rem); line-height:1.25; margin:2.5rem 0 1rem; color:#111827; font-weight:700;">📦 About the Project</h2>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">mosamem is an open-source project created for the Arabic creative community and anyone who wants a capable editor without a subscription. The application is built with modern desktop technology and focuses on right-to-left support, Arabic typography, and practical editing tools. Because it is open-source, you can look at how it works, report problems, and suggest improvements through the project page.</p>
+
+<p style="font-size:clamp(1rem, 2.5vw, 1.125rem); margin:0 0 1.25rem; color:#374151;">The project covers topics such as Arabic typography, background removal, layers, PSD files, right-to-left layout, and on-device AI. It is available on GitHub, where releases are published. If you are unsure which file to get, visit the download page and choose the version made for your operating system.</p>
+
+<div style="text-align:center; margin:2rem 0 0.5rem;">
+<a href="https://github.com/ZORO-69-max/mosamem" style="display:inline-block; background:linear-gradient(135deg, #11998e 0%, #38ef7d 100%); color:#06231a; text-decoration:none; font-weight:800; padding:1rem 1.7rem; border-radius:999px; box-shadow:0 12px 26px rgba(17,153,142,0.30); font-size:clamp(1rem, 2.5vw, 1.125rem);">✅ Get mosamem Now</a>
+</div>
+
+</main>
 </body>
 </html>
-
