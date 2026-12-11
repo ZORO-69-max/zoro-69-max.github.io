@@ -3,114 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>导航主页</title>
+  <title>金币买卖所</title>
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-    html, body {
-      height: 100%;
-      background-color: #f3f5f8;
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
-    }
-    /* 可上下滚动/拖动的全屏列表容器 */
-    .scroll-container {
-      height: 100vh;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch; /* iPad/手机端丝滑惯性滑动 */
-      padding: 18px 16px 40px;
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background-color: #f4f5f7;
+      color: #1f2329;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
     }
-    /* 单个大按键卡片 */
-    .nav-card {
+
+    .container {
       width: 100%;
-      height: 25vh; /* 高度占屏幕 25% */
-      min-height: 160px;
-      flex-shrink: 0; /* 防止被压缩，确保列表超出屏幕可滚动 */
-      border-radius: 22px;
-      text-decoration: none;
-      color: #ffffff;
+      max-width: 640px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 48px 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    /* 第一部分：标题 */
+    .header-section {
+      margin-bottom: 48px;
+    }
+
+    .header-section h1 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #111827;
+    }
+
+    /* 第二部分：左右双按钮 */
+    .action-section {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .btn {
+      flex: 1;
       display: flex;
       justify-content: center;
       align-items: center;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-      user-select: none;
-    }
-    .nav-card:active {
-      transform: scale(0.97);
-    }
-    /* 超大汉字：字号设为 42vw（接近屏幕宽度的一半），同时限制最大高度不溢出 */
-    .big-char {
-      font-size: min(42vw, 19vh);
-      font-weight: 900;
-      line-height: 1;
-      letter-spacing: 0;
+      height: 72px;
+      font-size: 22px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
     }
 
-    /* 10种循环渐变配色 */
-    .c1  { background: linear-gradient(135deg, #1e62d0 0%, #3b82f6 100%); }
-    .c2  { background: linear-gradient(135deg, #15803d 0%, #22c55e 100%); }
-    .c3  { background: linear-gradient(135deg, #ea580c 0%, #f97316 100%); }
-    .c4  { background: linear-gradient(135deg, #7e22ce 0%, #a855f7 100%); }
-    .c5  { background: linear-gradient(135deg, #be123c 0%, #f43f5e 100%); }
-    .c6  { background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%); }
-    .c7  { background: linear-gradient(135deg, #b45309 0%, #f59e0b 100%); }
-    .c8  { background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%); }
-    .c9  { background: linear-gradient(135deg, #0369a1 0%, #0ea5e9 100%); }
-    .c10 { background: linear-gradient(135deg, #334155 0%, #64748b 100%); }
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    /* 左边：我要买币 */
+    .btn-buy {
+      background-color: #f59e0b;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-buy:hover {
+      opacity: 0.92;
+    }
+
+    /* 右边：我要卖币 */
+    .btn-sell {
+      background-color: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+
+    .btn-sell:hover {
+      opacity: 0.92;
+    }
   </style>
 </head>
 <body>
 
-  <div class="scroll-container">
-    <!-- 壹：保留链接到我是李想/李三芬页面 -->
-    <a href="lisanfeng.html" class="nav-card c1">
-      <span class="big-char">壹</span>
-    </a>
+  <main class="container">
+    <!-- 第一大部分：标题 -->
+    <header class="header-section">
+      <h1>金币买卖所</h1>
+    </header>
 
-    <!-- 贰：保留链接到大厂上岸/大总商城页面 -->
-    <a href="dazong.html" class="nav-card c2">
-      <span class="big-char">贰</span>
-    </a>
-
-    <!-- 叁 至 拾：后续建好对应页面后，只需把 href="#" 改成对应文件名即可 -->
-    <a href="#" class="nav-card c3">
-      <span class="big-char">叁</span>
-    </a>
-
-    <a href="#" class="nav-card c4">
-      <span class="big-char">肆</span>
-    </a>
-
-    <a href="#" class="nav-card c5">
-      <span class="big-char">伍</span>
-    </a>
-
-    <a href="#" class="nav-card c6">
-      <span class="big-char">陆</span>
-    </a>
-
-    <a href="#" class="nav-card c7">
-      <span class="big-char">柒</span>
-    </a>
-
-    <a href="#" class="nav-card c8">
-      <span class="big-char">捌</span>
-    </a>
-
-    <a href="#" class="nav-card c9">
-      <span class="big-char">玖</span>
-    </a>
-
-    <a href="#" class="nav-card c10">
-      <span class="big-char">拾</span>
-    </a>
-  </div>
+    <!-- 第二大部分：左右两个按钮 -->
+    <section class="action-section">
+      <a href="buy.html" class="btn btn-buy">我要买币</a>
+      <a href="sell.html" class="btn btn-sell">我要卖币</a>
+    </section>
+  </main>
 
 </body>
 </html>
