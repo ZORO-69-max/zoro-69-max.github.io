@@ -17,6 +17,90 @@
       padding-bottom: 50px;
     }
 
+    /* 前置密码遮罩层样式 */
+    #auth-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: linear-gradient(135deg, #f3f5f8 0%, #e2e8f0 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .auth-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 360px;
+      padding: 32px 24px;
+      border-radius: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .auth-icon {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background-color: #ff0000;
+      color: #ffffff;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .auth-box h2 {
+      font-size: 20px;
+      margin-bottom: 8px;
+      color: #0f0f0f;
+    }
+    .auth-box p {
+      font-size: 13px;
+      color: #606060;
+      margin-bottom: 20px;
+    }
+    .auth-input {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 16px;
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      outline: none;
+      text-align: center;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .auth-input:focus {
+      border-color: #ff0000;
+    }
+    .auth-error {
+      color: #dc2626;
+      font-size: 13px;
+      min-height: 20px;
+      margin-bottom: 10px;
+    }
+    .auth-btn {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #ffffff;
+      background-color: #ff0000;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-bottom: 12px;
+    }
+    .auth-btn:active {
+      background-color: #cc0000;
+    }
+    .auth-back {
+      display: inline-block;
+      font-size: 13px;
+      color: #606060;
+      text-decoration: none;
+    }
+
     /* 顶部 YouTube 风格导航栏 */
     .navbar {
       position: sticky;
@@ -291,158 +375,206 @@
 </head>
 <body>
 
-  <!-- 顶部导航栏 -->
-  <nav class="navbar">
-    <div class="brand">
-      <div class="yt-icon">▶</div>
-      <span>三芬频道</span>
-    </div>
-    <div class="search-bar">
-      <input type="text" placeholder="搜索视频、图片或音频...">
-      <button>🔍</button>
-    </div>
-    <a href="index.html" class="home-btn">返回首页</a>
-  </nav>
-
-  <!-- 分类标签栏 -->
-  <div class="chips-bar">
-    <div class="chip active">全部</div>
-    <div class="chip">精选视频</div>
-    <div class="chip">无损音频 / 播客</div>
-    <div class="chip">摄影图片集</div>
-    <div class="chip">日常 Vlog</div>
-    <div class="chip">最新发布</div>
-  </div>
-
-  <div class="container">
-    <!-- 1. 视频区块 -->
-    <div class="section-heading">🎬 推荐视频</div>
-    <div class="video-grid">
-      <div class="video-card">
-        <div class="thumbnail" style="background: linear-gradient(135deg, #1f1c2c, #928dab);">
-          🎥
-          <span class="duration">12:45</span>
-        </div>
-        <div class="video-meta">
-          <div class="avatar">芬</div>
-          <div class="meta-text">
-            <h3>深夜城市漫步 4K 实拍记录 · 霓虹与街景</h3>
-            <p>李三芬官方频道<br>3.4万次观看 · 2天前</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="thumbnail" style="background: linear-gradient(135deg, #0f2027, #2c5364);">
-          🎬
-          <span class="duration">08:19</span>
-        </div>
-        <div class="video-meta">
-          <div class="avatar">芬</div>
-          <div class="meta-text">
-            <h3>桌面极简设备分享与日常效率工具开箱体验</h3>
-            <p>李三芬官方频道<br>1.8万次观看 · 5天前</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="thumbnail" style="background: linear-gradient(135deg, #3a1c71, #d76d77);">
-          📽️
-          <span class="duration">24:03</span>
-        </div>
-        <div class="video-meta">
-          <div class="avatar">芬</div>
-          <div class="meta-text">
-            <h3>周末美食探店合集：隐藏在巷子里的地道风味</h3>
-            <p>李三芬官方频道<br>5.1万次观看 · 1周前</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="thumbnail" style="background: linear-gradient(135deg, #134e5e, #71b280);">
-          🎞️
-          <span class="duration">15:30</span>
-        </div>
-        <div class="video-meta">
-          <div class="avatar">芬</div>
-          <div class="meta-text">
-            <h3>零基础入门教程：如何快速搭建自己的个人主页</h3>
-            <p>李三芬官方频道<br>9.2万次观看 · 2周前</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 2. 音频区块 -->
-    <div class="section-heading">🎧 音频与播客电台</div>
-    <div class="audio-grid">
-      <div class="audio-card">
-        <div class="audio-cover">🎵</div>
-        <div class="audio-info">
-          <h4>Vol.01 深夜纯音乐与白噪音伴眠</h4>
-          <p>李三芬电台 · 03:42</p>
-          <!-- 后续把音频文件传到仓库后，在 src="" 填入文件名即可直接播放 -->
-          <audio controls src=""></audio>
-        </div>
-      </div>
-
-      <div class="audio-card">
-        <div class="audio-cover" style="background: linear-gradient(135deg, #c31432, #240b36);">🎙️</div>
-        <div class="audio-info">
-          <h4>Vol.02 随想录：聊聊最近的生活与见闻</h4>
-          <p>李三芬电台 · 18:15</p>
-          <audio controls src=""></audio>
-        </div>
-      </div>
-
-      <div class="audio-card">
-        <div class="audio-cover" style="background: linear-gradient(135deg, #11998e, #38ef7d);">📻</div>
-        <div class="audio-info">
-          <h4>Vol.03 经典老歌翻唱与吉他弹唱采样</h4>
-          <p>李三芬电台 · 04:28</p>
-          <audio controls src=""></audio>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3. 图片动态区块 -->
-    <div class="section-heading">🖼️ 精选图集与社区动态</div>
-    <div class="photo-grid">
-      <div class="photo-card">
-        <div class="photo-box" style="background:#eef2f3;">🌅</div>
-        <div class="photo-caption">
-          <p>清晨六点的海边日出，随手拍下的绝美天色。</p>
-          <div class="photo-stats">👍 1,240 &nbsp;&nbsp; 💬 86 条评论</div>
-        </div>
-      </div>
-
-      <div class="photo-card">
-        <div class="photo-box" style="background:#fdfbfb;">📸</div>
-        <div class="photo-caption">
-          <p>新入手的随身相机试拍样张，色彩质感很满意。</p>
-          <div class="photo-stats">👍 892 &nbsp;&nbsp; 💬 45 条评论</div>
-        </div>
-      </div>
-
-      <div class="photo-card">
-        <div class="photo-box" style="background:#f3e7e9;">🌃</div>
-        <div class="photo-caption">
-          <p>雨后的街道倒影，城市安静下来的瞬间。</p>
-          <div class="photo-stats">👍 2,105 &nbsp;&nbsp; 💬 134 条评论</div>
-        </div>
-      </div>
-
-      <div class="photo-card">
-        <div class="photo-box" style="background:#e3eeff;">🏔️</div>
-        <div class="photo-caption">
-          <p>远眺山景与云海，假期放松好去处。</p>
-          <div class="photo-stats">👍 1,560 &nbsp;&nbsp; 💬 72 条评论</div>
-        </div>
-      </div>
+  <!-- 前置密码验证遮罩层 -->
+  <div id="auth-overlay">
+    <div class="auth-box">
+      <div class="auth-icon">🔒</div>
+      <h2>访问验证</h2>
+      <p>请输入访问密码以进入三芬频道</p>
+      <input type="password" id="pwd-input" class="auth-input" placeholder="请输入密码" inputmode="numeric">
+      <div id="pwd-error" class="auth-error"></div>
+      <button type="button" class="auth-btn" onclick="checkPassword()">确认进入</button>
+      <a href="index.html" class="auth-back">← 返回首页</a>
     </div>
   </div>
+
+  <!-- 原有页面主体内容（验证通过前保持隐藏） -->
+  <div id="page-content" style="display: none;">
+    <!-- 顶部导航栏 -->
+    <nav class="navbar">
+      <div class="brand">
+        <div class="yt-icon">▶</div>
+        <span>三芬频道</span>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="搜索视频、图片或音频...">
+        <button>🔍</button>
+      </div>
+      <a href="index.html" class="home-btn">返回首页</a>
+    </nav>
+
+    <!-- 分类标签栏 -->
+    <div class="chips-bar">
+      <div class="chip active">全部</div>
+      <div class="chip">精选视频</div>
+      <div class="chip">无损音频 / 播客</div>
+      <div class="chip">摄影图片集</div>
+      <div class="chip">日常 Vlog</div>
+      <div class="chip">最新发布</div>
+    </div>
+
+    <div class="container">
+      <!-- 1. 视频区块 -->
+      <div class="section-heading">🎬 推荐视频</div>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="thumbnail" style="background: linear-gradient(135deg, #1f1c2c, #928dab);">
+            🎥
+            <span class="duration">12:45</span>
+          </div>
+          <div class="video-meta">
+            <div class="avatar">芬</div>
+            <div class="meta-text">
+              <h3>深夜城市漫步 4K 实拍记录 · 霓虹与街景</h3>
+              <p>李三芬官方频道<br>3.4万次观看 · 2天前</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="thumbnail" style="background: linear-gradient(135deg, #0f2027, #2c5364);">
+            🎬
+            <span class="duration">08:19</span>
+          </div>
+          <div class="video-meta">
+            <div class="avatar">芬</div>
+            <div class="meta-text">
+              <h3>桌面极简设备分享与日常效率工具开箱体验</h3>
+              <p>李三芬官方频道<br>1.8万次观看 · 5天前</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="thumbnail" style="background: linear-gradient(135deg, #3a1c71, #d76d77);">
+            📽️
+            <span class="duration">24:03</span>
+          </div>
+          <div class="video-meta">
+            <div class="avatar">芬</div>
+            <div class="meta-text">
+              <h3>周末美食探店合集：隐藏在巷子里的地道风味</h3>
+              <p>李三芬官方频道<br>5.1万次观看 · 1周前</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="thumbnail" style="background: linear-gradient(135deg, #134e5e, #71b280);">
+            🎞️
+            <span class="duration">15:30</span>
+          </div>
+          <div class="video-meta">
+            <div class="avatar">芬</div>
+            <div class="meta-text">
+              <h3>零基础入门教程：如何快速搭建自己的个人主页</h3>
+              <p>李三芬官方频道<br>9.2万次观看 · 2周前</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 音频区块 -->
+      <div class="section-heading">🎧 音频与播客电台</div>
+      <div class="audio-grid">
+        <div class="audio-card">
+          <div class="audio-cover">🎵</div>
+          <div class="audio-info">
+            <h4>Vol.01 深夜纯音乐与白噪音伴眠</h4>
+            <p>李三芬电台 · 03:42</p>
+            <audio controls src=""></audio>
+          </div>
+        </div>
+
+        <div class="audio-card">
+          <div class="audio-cover" style="background: linear-gradient(135deg, #c31432, #240b36);">🎙️</div>
+          <div class="audio-info">
+            <h4>Vol.02 随想录：聊聊最近的生活与见闻</h4>
+            <p>李三芬电台 · 18:15</p>
+            <audio controls src=""></audio>
+          </div>
+        </div>
+
+        <div class="audio-card">
+          <div class="audio-cover" style="background: linear-gradient(135deg, #11998e, #38ef7d);">📻</div>
+          <div class="audio-info">
+            <h4>Vol.03 经典老歌翻唱与吉他弹唱采样</h4>
+            <p>李三芬电台 · 04:28</p>
+            <audio controls src=""></audio>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 图片动态区块 -->
+      <div class="section-heading">🖼️ 精选图集与社区动态</div>
+      <div class="photo-grid">
+        <div class="photo-card">
+          <div class="photo-box" style="background:#eef2f3;">🌅</div>
+          <div class="photo-caption">
+            <p>清晨六点的海边日出，随手拍下的绝美天色。</p>
+            <div class="photo-stats">👍 1,240 &nbsp;&nbsp; 💬 86 条评论</div>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-box" style="background:#fdfbfb;">📸</div>
+          <div class="photo-caption">
+            <p>新入手的随身相机试拍样张，色彩质感很满意。</p>
+            <div class="photo-stats">👍 892 &nbsp;&nbsp; 💬 45 条评论</div>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-box" style="background:#f3e7e9;">🌃</div>
+          <div class="photo-caption">
+            <p>雨后的街道倒影，城市安静下来的瞬间。</p>
+            <div class="photo-stats">👍 2,105 &nbsp;&nbsp; 💬 134 条评论</div>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-box" style="background:#e3eeff;">🏔️</div>
+          <div class="photo-caption">
+            <p>远眺山景与云海，假期放松好去处。</p>
+            <div class="photo-stats">👍 1,560 &nbsp;&nbsp; 💬 72 条评论</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PASSCODE = "123";
+    const overlay = document.getElementById("auth-overlay");
+    const content = document.getElementById("page-content");
+    const input = document.getElementById("pwd-input");
+    const errorMsg = document.getElementById("pwd-error");
+
+    // 当前标签页已验证过则直接放行，无需重复输入
+    if (sessionStorage.getItem("lisanfen_unlocked") === "true") {
+      overlay.style.display = "none";
+      content.style.display = "block";
+    }
+
+    function checkPassword() {
+      if (input.value.trim() === PASSCODE) {
+        sessionStorage.setItem("lisanfen_unlocked", "true");
+        overlay.style.display = "none";
+        content.style.display = "block";
+      } else {
+        errorMsg.textContent = "密码错误，请重新输入";
+        input.value = "";
+        input.focus();
+      }
+    }
+
+    // 支持键盘回车直接提交
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        checkPassword();
+      }
+    });
+  </script>
 
 </body>
 </html>
