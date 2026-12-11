@@ -3,65 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的论坛欢迎页</title>
+  <title>导航主页</title>
   <style>
-    body {
+    * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+    body {
       min-height: 100vh;
+      background-color: #f3f5f8;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
       display: flex;
       flex-direction: column;
-      justify-content: center; /* 垂直居中 */
-      align-items: center;     /* 水平居中 */
-      background-color: #f4f6f9;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      align-items: center;
+      padding: 20px 16px; /* 两边留一点点空隙 */
     }
-    h1 {
-      margin-bottom: 32px;
-      color: #222;
-    }
-    /* 一左一右居中排列的按键容器 */
-    .btn-group {
+    .nav-list {
+      width: 100%;
       display: flex;
+      flex-direction: column;
+      gap: 18px; /* 按键之间的上下间距 */
+    }
+    .nav-card {
+      width: 100%;
+      height: 25vh; /* 每个按键占据当前屏幕高度的 25% */
+      min-height: 140px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 24px; /* 两个按键之间的间距 */
-      width: 90%;
-      max-width: 420px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    /* 按键样式 */
-    .nav-btn {
-      flex: 1; /* 让左右两个按键等宽分布 */
-      text-align: center;
-      padding: 16px 20px;
-      font-size: 18px;
-      font-weight: bold;
-      color: #ffffff;
-      background-color: #007bff;
-      text-decoration: none;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
-      transition: transform 0.15s, background-color 0.2s;
+    .nav-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.14);
     }
-    .nav-btn:hover {
-      background-color: #0056b3;
-      transform: translateY(-2px);
+    .nav-card:active {
+      transform: scale(0.98);
     }
-    .nav-btn.dazong {
-      background-color: #28a745;
-      box-shadow: 0 4px 10px rgba(40, 167, 69, 0.2);
+    /* 第一个按键：我是李想（深海蓝渐变） */
+    .card-lixiang {
+      background: linear-gradient(135deg, #1e62d0 0%, #3b82f6 100%);
     }
-    .nav-btn.dazong:hover {
-      background-color: #1e7e34;
+    /* 第二个按键：大厂上岸（翡翠绿渐变） */
+    .card-dachang {
+      background: linear-gradient(135deg, #15803d 0%, #22c55e 100%);
+    }
+    .card-title {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .card-sub {
+      font-size: 14px;
+      opacity: 0.85;
+      margin-top: 8px;
+      letter-spacing: 1px;
     }
   </style>
 </head>
 <body>
-  <h1>欢迎来到我的论坛</h1>
-  
-  <div class="btn-group">
-    <a href="lisanfeng.html" class="nav-btn">我是李三芬</a>
-    <a href="dazong.html" class="nav-btn dazong">我是大总</a>
+
+  <div class="nav-list">
+    <a href="lisanfeng.html" class="nav-card card-lixiang">
+      <div class="card-title">我是李想</div>
+      <div class="card-sub">点击进入专属频道 →</div>
+    </a>
+
+    <a href="dazong.html" class="nav-card card-dachang">
+      <div class="card-title">大厂上岸</div>
+      <div class="card-sub">点击进入精选专区 →</div>
+    </a>
   </div>
+
 </body>
 </html>
